@@ -1,0 +1,32 @@
+# ملف استثناءات Git
+# يحدد الملفات والمجلدات التي لا يجب تتبعها بواسطة Git
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ملفات المحررات
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ملفات التطوير
+node_modules/
+dist/
+build/
+
+# ملفات السجلات
+*.log
+npm-debug.log*
+
+# ملفات مؤقتة
+.tmp/
+temp/
+
+# ملفات البيئة
+.env
+.env.local

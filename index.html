@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!-- 
+    مشروع HTML/CSS متكامل
+    تاريخ الإنشاء: 2026
+    الوصف: مشروع ويب احترافي يعرض مثالاً على هيكلة HTML وتنسيق CSS حديث
+    المؤلف: فريق التطوير
+-->
+<html lang="ar">
+<head>
+    <!-- 
+        قسم رأس الصفحة (Head)
+        يحتوي على البيانات الوصفية والإعدادات الأساسية للصفحة
+    -->
+    
+    <!-- تحديد ترميز الأحرف (UTF-8) لدعم اللغات المختلفة -->
+    <meta charset="UTF-8">
+    
+    <!-- تحديد viewport لضمان استجابة الصفحة على الأجهزة المختلفة -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- وصف الصفحة للمحركات البحثية -->
+    <meta name="description" content="مشروع HTML/CSS احترافي يعرض أفضل الممارسات في تطوير الويب">
+    
+    <!-- الكلمات المفتاحية للبحث -->
+    <meta name="keywords" content="HTML, CSS, ويب, تطوير, مشروع">
+    
+    <!-- اسم المؤلف -->
+    <meta name="author" content="فريق التطوير">
+    
+    <!-- عنوان الصفحة الذي يظهر في تبويب المتصفح -->
+    <title>مشروع HTML/CSS احترافي</title>
+    
+    <!-- ربط ملف CSS الخارجي -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 
+        قسم جسم الصفحة (Body)
+        يحتوي على جميع المحتوى المرئي للصفحة
+    -->
+    
+    <!-- رأس الصفحة (Header) -->
+    <header class="header">
+        <!-- شريط التنقل الرئيسي -->
+        <nav class="navbar">
+            <!-- شعار الموقع -->
+            <div class="logo">
+                <h1>مشروعي</h1>
+            </div>
+            
+            <!-- قائمة التنقل -->
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">عن المشروع</a></li>
+                <li><a href="#services" class="nav-link">الخدمات</a></li>
+                <li><a href="#contact" class="nav-link">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- القسم الرئيسي للصفحة -->
+    <main>
+        <!-- قسم البطل (Hero Section) -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">أهلاً بك في مشروعي</h1>
+                <p class="hero-subtitle">مشروع HTML/CSS احترافي مع توثيق كامل</p>
+                <button class="btn btn-primary">ابدأ الآن</button>
+            </div>
+        </section>
+
+        <!-- قسم المعلومات (About Section) -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">عن المشروع</h2>
+                <p class="section-description">
+                    هذا المشروع يعرض أفضل الممارسات في تطوير الويب باستخدام HTML و CSS.
+                    تم توثيق جميع الأكواد بالتفصيل لسهولة الفهم والصيانة.
+                </p>
+            </div>
+        </section>
+
+        <!-- قسم الخدمات (Services Section) -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-title">الخدمات</h2>
+                
+                <!-- شبكة الخدمات -->
+                <div class="services-grid">
+                    <!-- بطاقة الخدمة الأولى -->
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3 class="service-title">التصميم</h3>
+                        <p class="service-description">تصميم احترافي وجذاب يلبي احتياجات مشروعك</p>
+                    </div>
+
+                    <!-- بطاقة الخدمة الثانية -->
+                    <div class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3 class="service-title">التطوير</h3>
+                        <p class="service-description">تطوير ويب حديث باستخدام أحدث التقنيات</p>
+                    </div>
+
+                    <!-- بطاقة الخدمة الثالثة -->
+                    <div class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3 class="service-title">الاستجابة</h3>
+                        <p class="service-description">مواقع استجابية تعمل على جميع الأجهزة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم الاتصال (Contact Section) -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">اتصل بنا</h2>
+                
+                <!-- نموذج الاتصال -->
+                <form class="contact-form" method="POST" action="#">
+                    <!-- حقل الاسم -->
+                    <div class="form-group">
+                        <label for="name" class="form-label">الاسم:</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            class="form-input" 
+                            placeholder="أدخل اسمك"
+                            required
+                        >
+                    </div>
+
+                    <!-- حقل البريد الإلكتروني -->
+                    <div class="form-group">
+                        <label for="email" class="form-label">البريد الإلكتروني:</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input" 
+                            placeholder="أدخل بريدك الإلكتروني"
+                            required
+                        >
+                    </div>
+
+                    <!-- حقل الرسالة -->
+                    <div class="form-group">
+                        <label for="message" class="form-label">الرسالة:</label>
+                        <textarea 
+                            id="message" 
+                            name="message" 
+                            class="form-textarea" 
+                            placeholder="أدخل رسالتك"
+                            rows="5"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <!-- زر الإرسال -->
+                    <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- تذييل الصفحة (Footer) -->
+    <footer class="footer">
+        <div class="container">
+            <!-- محتوى التذييل -->
+            <p class="footer-text">
+                &copy; 2026 جميع الحقوق محفوظة. تم تطويره بواسطة فريق التطوير
+            </p>
+            
+            <!-- روابط التواصل الاجتماعي -->
+            <div class="social-links">
+                <a href="#" class="social-link" title="فيسبوك">f</a>
+                <a href="#" class="social-link" title="تويتر">𝕏</a>
+                <a href="#" class="social-link" title="لينكدإن">in</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
